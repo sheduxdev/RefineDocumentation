@@ -33,7 +33,6 @@ Bolt is Refine Development's practice core for competitive Minecraft PvP servers
 | Retention | Yes | Bolt is loaded through Retention. |
 | MongoDB | Yes | Stores profiles, statistics, match history, kits, and persistent data. |
 | FastAsyncWorldEdit | Yes | Required by Bolt for arena schematics and paste resets. Use our FAWE-Legacy fork below. |
-| ProtocolLib | Conditional | Required when `FORCE_ENTITY_HIDER` is enabled. |
 | PlaceholderAPI | Optional | Enables PlaceholderAPI parsing in supported Bolt messages and menus. |
 | Citizens | Optional | Required for NPC/bot-related setups that depend on Citizens. |
 | Vault | Optional | Used only when your setup integrates Vault-supported economy or permissions. |
@@ -76,7 +75,6 @@ Use the Refine FAWE-Legacy build for Carbon/legacy environments:
 **Bolt disables itself on startup**
 
 - Make sure FastAsyncWorldEdit is installed and enabled.
-- If `FORCE_ENTITY_HIDER` is enabled, make sure ProtocolLib is installed.
 - Restart the server after adding missing dependencies.
 
 **Arena resets fail or paste arenas do not update**
