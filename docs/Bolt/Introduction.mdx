@@ -84,6 +84,11 @@ Use the Refine FAWE-Legacy build for Carbon/legacy environments:
 - Use `/arena saveChanges <arena>` after editing a standalone arena.
 - Use `/arena saveAllChanges` after larger schematic maintenance.
 
+**Arena copies are empty after their chunks unload or the server restarts**
+
+- On Radium, set `FUNCTIONALITY.SAVING.DISABLE-CHUNKS` to `false` for the arena world. When it is `true`, chunks are never written to disk and pasted copies are lost.
+- Bolt pastes an empty copy again before a match starts, but the setting still has to be corrected.
+
 **MongoDB connection fails**
 
 - Check host, port, username, password, database name, and authentication database in `database.yml`.
